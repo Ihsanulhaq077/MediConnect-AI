@@ -1,0 +1,43 @@
+# Python / venv
+.venv/
+venv/
+env/
+.env
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+
+# Node / Next.js
+node_modules/
+.next/
+out/
+*.log
+npm-debug.log*
+
+# IDE / OS
+.idea/
+.vscode/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# Backend
+backend/.env
+backend/mediconnect-dev.db
+
+# Logs
+*.log
+logs/
+
+# Distribution
+dist/
+build/
+
+# Python-specific
+*.egg-info/
+*.egg
